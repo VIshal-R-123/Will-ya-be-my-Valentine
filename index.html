@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+    <button id="mute-btn" class="mute-btn">🔇</button>
+
+    <!-- Particles Container -->
+    <div id="particles-container"></div>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Landing Screen -->
+    <div id="landing-screen" class="screen active">
+        <div class="content">
+            <h1 class="typing-text" id="landing-text"></h1>
+            <p class="pulse-text">Press anywhere to continue 💕</p>
+        </div>
+    </div>
+
+    <!-- Quiz Intro -->
+    <div id="quiz-intro-screen" class="screen">
+        <div class="content">
+            <h1 class="glow-text">Quiz Time 💖</h1>
+        </div>
+    </div>
+
+    <!-- Question Screens -->
+    <div id="question-1-screen" class="screen quiz-screen">
+        <div class="quiz-card glass">
+            <h2>Who is the most prettiest Woman in the entire world?</h2>
+            <div class="options">
+                <button class="option-btn" data-answer="a">a) Megan Fox</button>
+                <button class="option-btn" data-answer="b">b) Madison Beer</button>
+                <button class="option-btn" data-answer="c">c) Sandhu 😍</button>
+                <button class="option-btn" data-answer="d">d) Aishwarya Rai</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="question-2-screen" class="screen quiz-screen">
+        <div class="quiz-card glass">
+            <h2>Who has the most cutest and the most beautiful voice in the world which while hearing can even make u sleep like a little child?</h2>
+            <div class="options">
+                <button class="option-btn" data-answer="a">a) Yesudas</button>
+                <button class="option-btn" data-answer="b">b) The Weekend</button>
+                <button class="option-btn" data-answer="c">c) IlayaRaja</button>
+                <button class="option-btn" data-answer="d">d) Bujji ( Sandhuu ) 🫣</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="question-3-screen" class="screen quiz-screen">
+        <div class="quiz-card glass">
+            <h2>Which is my Favourite snack?</h2>
+            <div class="options">
+                <button class="option-btn" data-answer="a">a) Butter Bun ey ( Sandhuuu ) 😚</button>
+                <button class="option-btn" data-answer="b">b) Paneer Jamun</button>
+                <button class="option-btn" data-answer="c">c) Chicken</button>
+                <button class="option-btn" data-answer="d">d) Pizza</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popups -->
+    <div id="popup-overlay" class="popup-overlay">
+        <div class="popup glass" id="popup-content">
+            <h2 id="popup-title"></h2>
+            <p id="popup-message"></p>
+            <button id="popup-btn" class="popup-btn">Next</button>
+        </div>
+    </div>
+
+    <!-- Proposal Screen -->
+    <div id="proposal-screen" class="screen">
+        <div class="content">
+            <h1 class="typing-text" id="proposal-text">Will You Be My Valentine Sandhya? 💖</h1>
+            <div class="proposal-buttons">
+                <button id="yes-btn" class="btn yes-btn">❤️ YES</button>
+                <button id="no-btn" class="btn no-btn">😏 NO</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Screen -->
+    <div id="success-screen" class="screen">
+        <div class="content">
+            <h1 class="glow-text">We are Valentine Couples now Sandhya 🥰💞</h1>
+            <p class="hidden-hint">(Double click anywhere for a secret)</p>
+        </div>
+        <div id="hidden-message" class="hidden">
+            <h1>I will always choose you ❤️</h1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
